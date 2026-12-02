@@ -22,6 +22,71 @@ export interface PeriodSection {
 
 export const portfolioData: PeriodSection[] = [
   {
+    id: '2026-present',
+    period: '2026-Present',
+    company: 'Candor Medicare',
+    role_overview: {
+      title: 'Founder & Licensed Medicare Insurance Agent',
+      company_description: 'Independent Medicare agency designed and operated AI-native from day one',
+      key_metrics: [
+        'Designed and automated entirely with AI: custom systems across marketing, operations, and client experience',
+        'Operated via a team of AI agents for research, verification, content, and client work, with licensed agent oversight on every decision',
+        'Compares Medicare Advantage, Medigap, and Part D across 12 carrier organizations by doctors, prescriptions, pharmacy, and budget, at no cost to clients',
+        'Built 1,500+ plan pages across 24 counties in California and Florida from CMS plan data, re-verified monthly against source',
+        'Revenue positive in its first AEP season'
+      ]
+    },
+    achievements: [
+      {
+        title: 'AI-Native Operation Design',
+        description: 'Built Candor as an AI-native operation from the ground up: agent workflows handle plan research, doctor and drug verification, content production, inbox triage, and follow-up, while a licensed agent makes every recommendation and enrollment decision',
+        status: '[OPERATIONAL]',
+        link: 'https://candormedicare.com',
+        icon: 'zap'
+      },
+      {
+        title: 'Verified Plan Research System',
+        description: 'Custom systems pull CMS plan data, carrier networks, and formularies into side-by-side comparisons checked plan by plan, so recommendations rest on verified doctors, prescriptions, and costs rather than carrier marketing',
+        status: '[DEPLOYED]',
+        link: 'https://candormedicare.com',
+        icon: 'shield'
+      }
+    ]
+  },
+  {
+    id: '2025-2026',
+    period: '2025-2026',
+    company: 'Nirvana Labs',
+    role_overview: {
+      title: 'Director of Sales & Client Relationships',
+      company_description: 'Bare-metal cloud and dedicated API clusters: API, storage, and networking',
+      key_metrics: [
+        'Generated $1M+ ARR in 9 months',
+        'Closed multiple $100K+ contracts, median deal size ~$60K',
+        'Full-cycle AE: owned accounts from prospecting through close, expansion, and renewal',
+        'Highly consultative technical sale centered on latency, throughput, and infrastructure architecture',
+        'Sold to protocol foundations and infrastructure providers, including blockchain financial, trading, and market-making firms where shaving milliseconds is critical',
+        'Displaced hyperscalers on cost and performance, cutting client cloud spend up to 85% versus AWS and GCP'
+      ]
+    },
+    achievements: [
+      {
+        title: '$1M+ ARR in 9 Months',
+        description: 'Generated over $1M in ARR in nine months selling bare-metal cloud and dedicated API clusters to technical buyers',
+        status: '[COMPLETED]',
+        link: null,
+        icon: 'key'
+      },
+      {
+        title: 'Land-and-Expand Deal Motion',
+        description: 'Ran a land-and-expand motion: start with a simple proof of concept, prove the team, then grow accounts into large six-figure, multi-year deals',
+        status: '[DEPLOYED]',
+        link: null,
+        icon: 'zap'
+      }
+    ]
+  },
+  {
     id: '2023-2025',
     period: '2023-2025',
     company: 'BlockJoy',
